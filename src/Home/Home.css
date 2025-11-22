@@ -1,0 +1,54 @@
+.homebg{
+    background-image: url(https://t3.ftcdn.net/jpg/08/07/77/40/240_F_807774063_ERzMtfxaZ49Eovh0lE0jxWklD8HsUWOX.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+  
+  .profileBox {
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+  }
+  
+  .profileBox:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+  .word{
+    color: skyblue;
+    margin-left: 100px;
+    font-family: cursive;
+    font-style: italic;
+    font-size: 13px;
+    
+    padding-top: 100px;
+  }
+  .start{
+    padding-top: 210px;
+    margin-left:80px;
+    
+  }
+  .start-bt{
+    cursor: pointer;
+    width: 150px;
+    height: 30px;
+    border-radius: 20px;
+  }
+  .avatar-img{
+    size: 100px;
+  }
+  .dont{
+  
+    background-image: url(https://img.freepik.com/free-photo/blue-monday-concept-with-succulent-plant_23-2148719943.jpg?ga=GA1.1.409733471.1725242003&semt=ais_hybrid);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 180px;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    padding-top: 20px;
+  }
+  
+  

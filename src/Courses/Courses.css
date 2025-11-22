@@ -1,0 +1,22 @@
+.course-container {
+    padding: 20px;
+  }
+  
+  .course-card {
+    max-width: 345px; 
+    margin: auto; 
+  }
+  
+  .course-media {
+    height: 140px; 
+    object-fit: cover; 
+  }
+  
+  .course-title {
+    font-size: 1.25rem;
+  }
+  
+  .course-description {
+    color: rgba(0, 0, 0, 0.54);
+  }
+  
